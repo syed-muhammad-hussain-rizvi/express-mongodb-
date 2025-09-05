@@ -11,8 +11,8 @@ let tasksCollection;
 
 async function start() {
   await client.connect();
-  const db = client.db("todoapp");   // database name
-  tasksCollection = db.collection("tasks"); // collection name
+  const db = client.db("todoapp");  
+  tasksCollection = db.collection("tasks"); 
   console.log("DB connected");
 }
 
